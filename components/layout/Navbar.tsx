@@ -60,7 +60,8 @@ export function Navbar() {
           <LanguageToggle />
           <a
             href={shared.cvPath}
-            download={hero.cvFileName}
+            target="_blank"
+            rel="noopener noreferrer"
             className="font-mono2 inline-flex h-9 lg:h-10 items-center gap-1.5 lg:gap-2 rounded-full border border-slate-700 px-3.5 lg:px-5 text-[12px] lg:text-[13px] tracking-[0.1em] text-slate-200 uppercase transition-all hover:-translate-y-0.5 hover:border-emerald-300/60 hover:text-emerald-200"
           >
             <Download className="h-3.5 w-3.5 lg:h-4 lg:w-4" aria-hidden="true" />
@@ -111,7 +112,8 @@ export function Navbar() {
             <div className="mt-3 border-t border-slate-800 pt-3">
               <a
                 href={shared.cvPath}
-                download={hero.cvFileName}
+                target="_blank"
+                rel="noopener noreferrer"
                 onClick={() => setOpen(false)}
                 className="inline-flex h-11 w-full items-center justify-center gap-2 rounded-full bg-white px-6 text-sm font-semibold text-slate-950"
               >

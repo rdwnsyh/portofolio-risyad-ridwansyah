@@ -152,7 +152,8 @@ export function Hero() {
             <Magnet className="w-full sm:w-auto">
               <ButtonLink
                 href={shared.cvPath}
-                download={hero.cvFileName}
+                target="_blank"
+                rel="noopener noreferrer"
                 variant="secondary"
                 size="lg"
                 className="w-full sm:w-auto justify-center"

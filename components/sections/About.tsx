@@ -21,7 +21,7 @@ import { Magnet } from "@/components/shared/Magnet";
 const highlightIcons = [Briefcase, CheckCircle2, GraduationCap, Award] as const;
 
 export function About() {
-  const { about, hero, shared } = useContent();
+  const { about, shared } = useContent();
 
   return (
     <section
@@ -124,7 +124,8 @@ export function About() {
                 <Magnet className="w-full sm:w-auto">
                   <ButtonLink
                     href={shared.cvPath}
-                    download={hero.cvFileName}
+                    target="_blank"
+                    rel="noopener noreferrer"
                     size="lg"
                     className="w-full sm:w-auto justify-center"
                   >

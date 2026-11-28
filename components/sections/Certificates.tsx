@@ -4,14 +4,14 @@ import Image from "next/image";
 import { useState } from "react";
 import { SectionHeader } from "@/components/shared/SectionHeader";
 import { useContent } from "@/lib/i18n";
-import { ArrowUpRight, X } from "lucide-react";
+import { ArrowUpRight, FileText, X } from "lucide-react";
 
 type CertificateItem = {
   title: string;
   issuer: string;
   date?: string;
   image: string;
-  type: "image";
+  type: "image" | "pdf";
   description?: string;
   competencies?: string[];
 };
@@ -55,18 +55,27 @@ export function Certificates() {
                 className="relative block aspect-[4/3] w-full overflow-hidden"
                 aria-label={`${t.view}: ${item.title}`}
               >
-                <Image
-                  src={item.image}
-                  alt={item.title}
-                  fill
-                  sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"
-                  className="object-cover transition-transform duration-700 group-hover:scale-[1.02]"
-                  loading="lazy"
-                  onError={() =>
-                    setFailed((prev) => ({ ...prev, [item.image]: true }))
-                  }
-                />
-                {failed[item.image] && (
+                {item.type === "pdf" ? (
+                  <span className="absolute inset-0 flex flex-col items-center justify-center gap-2 bg-slate-900 px-4 text-center">
+                    <FileText className="h-10 w-10 text-emerald-300" aria-hidden="true" />
+                    <span className="font-mono2 text-[11px] uppercase tracking-[0.2em] text-slate-400">
+                      PDF
+                    </span>
+                  </span>
+                ) : (
+                  <Image
+                    src={item.image}
+                    alt={item.title}
+                    fill
+                    sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"
+                    className="object-cover transition-transform duration-700 group-hover:scale-[1.02]"
+                    loading="lazy"
+                    onError={() =>
+                      setFailed((prev) => ({ ...prev, [item.image]: true }))
+                    }
+                  />
+                )}
+                {item.type !== "pdf" && failed[item.image] && (
                   <span className="absolute inset-0 flex items-center justify-center bg-slate-900 px-4 text-center font-mono2 text-[11px] uppercase tracking-[0.2em] text-slate-500">
                     {item.title}
                   </span>
@@ -139,7 +148,25 @@ export function Certificates() {
               </div>
               <div className="grid gap-6 lg:grid-cols-[1.2fr_1fr]">
                 <div className="relative max-h-[50vh] w-full overflow-auto bg-black/40 lg:max-h-[80vh]">
-                  {failed[open.image] ? (
+                  {open.type === "pdf" ? (
+                    <div className="flex flex-col">
+                      <iframe
+                        src={open.image}
+                        title={open.title}
+                        className="h-[80vh] w-full bg-white"
+                      />
+                      <a
+                        href={open.image}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="font-mono2 inline-flex items-center justify-center gap-1.5 border-t border-slate-800 px-4 py-3 text-[11px] uppercase tracking-[0.18em] text-emerald-300 transition-colors hover:bg-emerald-300/10"
+                      >
+                        <FileText className="h-3.5 w-3.5" aria-hidden="true" />
+                        {t.view}
+                        <ArrowUpRight className="h-3.5 w-3.5" aria-hidden="true" />
+                      </a>
+                    </div>
+                  ) : failed[open.image] ? (
                     <div className="flex min-h-[240px] items-center justify-center px-6 py-16 text-center font-mono2 text-xs uppercase tracking-[0.2em] text-slate-500">
                       {open.title}
                     </div>
