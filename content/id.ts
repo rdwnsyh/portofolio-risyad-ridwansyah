@@ -138,6 +138,28 @@ export const idContent = {
           "SDLC",
           "QA Leadership",
         ],
+        evidence: [
+          {
+            src: "/images/bukti software quality assurance/summary.png",
+            alt: "Summary pengujian / testing summary",
+          },
+          {
+            src: "/images/bukti software quality assurance/gambar sistem yang dites.png",
+            alt: "Gambar sistem yang dites",
+          },
+          {
+            src: "/images/bukti software quality assurance/lampiran screen bug dan error excel.png",
+            alt: "Lampiran screen bug dan error (Excel)",
+          },
+          {
+            src: "/images/bukti software quality assurance/log dan status perbaikan bug.png",
+            alt: "Log dan status perbaikan bug",
+          },
+          {
+            src: "/images/bukti software quality assurance/laporan hasil testing.png",
+            alt: "Laporan hasil testing",
+          },
+        ],
       },
       {
         role: "Fullstack Developer Intern | KaGeo Collection Storage Management System",

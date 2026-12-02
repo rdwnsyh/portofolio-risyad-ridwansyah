@@ -1,0 +1,1589 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Risyad Ridwansyah | Portfolio Deck</title>
+    <style>
+      @font-face {
+        font-family: "Plus Jakarta Sans";
+        src: url("./.next/static/media/fba5a26ea33df6a3-s.p.18rizl4rsrl42.woff2")
+          format("woff2");
+        font-style: normal;
+        font-weight: 200 800;
+        font-display: swap;
+      }
+      @font-face {
+        font-family: Fraunces;
+        src: url("./.next/static/media/03bda585a99c6450-s.p.32sris142tqlb.woff2")
+          format("woff2");
+        font-style: normal;
+        font-weight: 100 900;
+        font-display: swap;
+      }
+      @font-face {
+        font-family: Fraunces;
+        src: url("./.next/static/media/3c7c6164b2587822-s.p.16u3vygyjnhr0.woff2")
+          format("woff2");
+        font-style: italic;
+        font-weight: 100 900;
+        font-display: swap;
+      }
+      @font-face {
+        font-family: "JetBrains Mono";
+        src: url("./.next/static/media/70bc3e132a0a741e-s.p.3t6q91iet4nsy.woff2")
+          format("woff2");
+        font-style: normal;
+        font-weight: 100 800;
+        font-display: swap;
+      }
+
+      :root {
+        --ink: #17212b;
+        --muted: #526170;
+        --navy: #071321;
+        --navy-soft: #0e1e2d;
+        --green: #087f62;
+        --mint: #6ee7b7;
+        --sky: #147c9e;
+        --line: #d7e0e5;
+        --paper: #f7f9fa;
+        --display: Fraunces, Georgia, serif;
+        --sans: "Plus Jakarta Sans", Arial, sans-serif;
+        --mono: "JetBrains Mono", Consolas, monospace;
+      }
+      * {
+        box-sizing: border-box;
+      }
+      html,
+      body {
+        margin: 0;
+        padding: 0;
+      }
+      body {
+        color: var(--ink);
+        background: #dce3e7;
+        font-family: var(--sans);
+        -webkit-print-color-adjust: exact;
+        print-color-adjust: exact;
+      }
+      a {
+        color: inherit;
+        text-decoration: none;
+      }
+      .slide {
+        position: relative;
+        width: 1280px;
+        height: 720px;
+        padding: 58px 76px 54px;
+        margin: 24px auto;
+        overflow: hidden;
+        background: var(--paper);
+        break-after: page;
+        page-break-after: always;
+      }
+      .slide:last-child {
+        break-after: auto;
+        page-break-after: auto;
+      }
+      .slide.dark {
+        color: #f4f8fa;
+        background: var(--navy);
+      }
+      .grid-bg::before {
+        position: absolute;
+        inset: 0;
+        z-index: 0;
+        background-image:
+          linear-gradient(rgba(148, 163, 184, 0.055) 1px, transparent 1px),
+          linear-gradient(
+            90deg,
+            rgba(148, 163, 184, 0.055) 1px,
+            transparent 1px
+          );
+        background-size: 46px 46px;
+        content: "";
+        mask-image: radial-gradient(
+          ellipse at 75% 30%,
+          #000 0%,
+          transparent 72%
+        );
+      }
+      .content {
+        position: relative;
+        z-index: 1;
+        height: 100%;
+      }
+      .eyebrow {
+        margin: 0 0 11px;
+        color: var(--green);
+        font-family: var(--mono);
+        font-size: 12px;
+        font-weight: 600;
+        letter-spacing: 0.12em;
+        text-transform: uppercase;
+      }
+      .dark .eyebrow {
+        color: var(--mint);
+      }
+      h1,
+      h2,
+      h3,
+      p {
+        margin-top: 0;
+      }
+      h1,
+      h2 {
+        font-family: var(--display);
+        font-weight: 600;
+      }
+      h1 {
+        margin-bottom: 14px;
+        font-size: 76px;
+        line-height: 0.98;
+      }
+      h2 {
+        margin-bottom: 20px;
+        color: var(--navy);
+        font-size: 48px;
+        line-height: 1.02;
+      }
+      .dark h2 {
+        color: #f4f8fa;
+      }
+      h3 {
+        margin-bottom: 8px;
+        color: var(--navy);
+        font-size: 19px;
+        line-height: 1.22;
+      }
+      .dark h3 {
+        color: #f4f8fa;
+      }
+      .accent {
+        color: var(--green);
+      }
+      .dark .accent {
+        color: var(--mint);
+      }
+      .intro {
+        max-width: 760px;
+        color: var(--muted);
+        font-size: 18px;
+        line-height: 1.55;
+      }
+      .dark .intro {
+        color: #c2cdd5;
+      }
+      .slide-no {
+        position: absolute;
+        right: 76px;
+        bottom: 28px;
+        color: #7d8a93;
+        font-family: var(--mono);
+        font-size: 11px;
+      }
+      .dark .slide-no {
+        color: #71818c;
+      }
+      .rule {
+        width: 56px;
+        height: 3px;
+        margin: 17px 0 22px;
+        background: var(--mint);
+      }
+      .chip {
+        display: inline-flex;
+        align-items: center;
+        min-height: 27px;
+        padding: 5px 10px;
+        border: 1px solid #c8d8d9;
+        border-radius: 999px;
+        color: #3e5863;
+        background: #f1f7f6;
+        font-family: var(--mono);
+        font-size: 10px;
+        line-height: 1.1;
+        white-space: nowrap;
+      }
+      .dark .chip {
+        color: #d3e2e8;
+        border-color: #3a4b57;
+        background: rgba(255, 255, 255, 0.045);
+      }
+      .topline {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        margin-bottom: 29px;
+        color: #75828c;
+        font-family: var(--mono);
+        font-size: 11px;
+        letter-spacing: 0.09em;
+        text-transform: uppercase;
+      }
+      .topline::after {
+        width: 78px;
+        height: 2px;
+        background: var(--mint);
+        content: "";
+      }
+      .dark .topline {
+        color: #91a1ac;
+      }
+
+      /* Cover */
+      .cover {
+        padding-top: 0;
+        padding-bottom: 0;
+      }
+      .cover .content {
+        display: grid;
+        grid-template-columns: 1.1fr 0.9fr;
+        align-items: center;
+        gap: 44px;
+      }
+      .cover-copy {
+        padding: 70px 0 65px;
+      }
+      .cover h1 span {
+        display: block;
+      }
+      .cover h1 .surname {
+        color: var(--mint);
+        font-style: italic;
+      }
+      .cover-role {
+        margin: 20px 0 0;
+        color: #d5e0e6;
+        font-size: 20px;
+        font-weight: 600;
+      }
+      .cover-caption {
+        max-width: 570px;
+        margin: 17px 0 0;
+        color: #bac8d0;
+        font-size: 17px;
+        line-height: 1.55;
+      }
+      .cover-links {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 12px 20px;
+        margin-top: 26px;
+        font-size: 13px;
+      }
+      .cover-links a {
+        color: #b7f7dc;
+        border-bottom: 1px solid rgba(110, 231, 183, 0.45);
+        padding-bottom: 3px;
+      }
+      .cover-photo-wrap {
+        position: relative;
+        width: 432px;
+        height: 496px;
+        justify-self: end;
+      }
+      .cover-photo-wrap::before {
+        position: absolute;
+        inset: 14px -14px -14px 14px;
+        border: 1px solid rgba(110, 231, 183, 0.55);
+        border-radius: 210px 210px 28px 28px;
+        content: "";
+        transform: rotate(2deg);
+      }
+      .cover-photo {
+        position: relative;
+        width: 100%;
+        height: 100%;
+        border: 1px solid #314451;
+        border-radius: 210px 210px 24px 24px;
+        background: #132635;
+        object-fit: cover;
+        object-position: center 27%;
+      }
+      .cover-stamp {
+        position: absolute;
+        right: -24px;
+        bottom: 35px;
+        padding: 17px 20px;
+        color: var(--navy);
+        background: var(--mint);
+        font-family: var(--mono);
+        font-size: 12px;
+        font-weight: 700;
+        letter-spacing: 0.04em;
+        text-transform: uppercase;
+        transform: rotate(-3deg);
+      }
+      .cover-footer {
+        position: absolute;
+        right: 76px;
+        bottom: 28px;
+        left: 76px;
+        display: flex;
+        justify-content: space-between;
+        color: #8797a2;
+        font-family: var(--mono);
+        font-size: 11px;
+      }
+
+      /* Slide 2 */
+      .profile-layout {
+        display: grid;
+        grid-template-columns: 0.95fr 1.05fr;
+        gap: 56px;
+        align-items: start;
+      }
+      .profile-copy {
+        font-size: 19px;
+        line-height: 1.6;
+      }
+      .stat-grid {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 13px;
+        margin-top: 26px;
+      }
+      .stat {
+        min-height: 102px;
+        padding: 17px 19px;
+        border-left: 3px solid var(--mint);
+        background: #0e1e2d;
+      }
+      .stat strong {
+        display: block;
+        color: var(--mint);
+        font-family: var(--display);
+        font-size: 34px;
+        line-height: 1;
+      }
+      .stat span {
+        display: block;
+        margin-top: 8px;
+        color: #d0dbe1;
+        font-size: 12px;
+      }
+      .capability-list {
+        display: grid;
+        gap: 12px;
+      }
+      .capability {
+        padding: 17px 20px;
+        border: 1px solid var(--line);
+        background: #fff;
+      }
+      .capability h3 {
+        margin-bottom: 6px;
+        font-size: 16px;
+      }
+      .dark .capability h3 {
+        color: var(--navy);
+      }
+      .capability p {
+        margin-bottom: 0;
+        color: var(--muted);
+        font-size: 14px;
+        line-height: 1.5;
+      }
+
+      /* Experience */
+      .experience-grid {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 16px;
+        margin-top: 31px;
+      }
+      .experience-card {
+        display: flex;
+        flex-direction: column;
+        min-height: 415px;
+        padding: 22px 22px 20px;
+        border-top: 3px solid var(--green);
+        background: #fff;
+        box-shadow: 0 10px 24px rgba(7, 19, 33, 0.055);
+      }
+      .experience-card .date {
+        margin-bottom: 12px;
+        color: var(--sky);
+        font-family: var(--mono);
+        font-size: 11px;
+        font-weight: 600;
+      }
+      .experience-card h3 {
+        min-height: 48px;
+        font-family: var(--display);
+        font-size: 22px;
+      }
+      .experience-card .company {
+        min-height: 40px;
+        margin-bottom: 15px;
+        color: #667580;
+        font-size: 12px;
+        font-weight: 600;
+      }
+      .experience-card ul {
+        margin: 0;
+        padding-left: 18px;
+        color: #40515d;
+        font-size: 13px;
+        line-height: 1.5;
+      }
+      .experience-card li {
+        margin-bottom: 8px;
+      }
+      .impact {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 6px;
+        margin-top: auto;
+        padding-top: 14px;
+      }
+      .impact span {
+        padding: 6px 8px;
+        color: #155e4b;
+        background: #e7f5ef;
+        font-family: var(--mono);
+        font-size: 10px;
+      }
+      .qa-evidence-grid {
+        display: grid;
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 14px;
+        margin-top: 21px;
+      }
+      .qa-evidence-card {
+        overflow: hidden;
+        border: 1px solid #dce4e8;
+        background: #fff;
+      }
+      .qa-evidence-card img {
+        display: block;
+        width: 100%;
+        height: 158px;
+        background: #e8eef0;
+        object-fit: cover;
+        object-position: center;
+      }
+      .qa-evidence-caption {
+        min-height: 48px;
+        padding: 8px 11px;
+        color: #465761;
+        font-size: 11px;
+        line-height: 1.35;
+      }
+      .qa-evidence-caption strong {
+        display: block;
+        margin-bottom: 2px;
+        color: var(--navy);
+        font-size: 11px;
+      }
+      .qa-evidence-note {
+        margin-top: 16px;
+        padding: 11px 14px;
+        border-left: 3px solid var(--green);
+        color: #3e5863;
+        background: #eaf5f0;
+        font-size: 12px;
+      }
+
+      /* Project cards */
+      .project-grid {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 17px;
+        margin-top: 23px;
+      }
+      .project-card {
+        min-width: 0;
+        overflow: hidden;
+        border: 1px solid #dce4e8;
+        background: white;
+      }
+      .project-image {
+        display: block;
+        width: 100%;
+        height: 215px;
+        background: #dce7eb;
+        object-fit: cover;
+        object-position: center;
+      }
+      .project-body {
+        padding: 16px 18px 17px;
+      }
+      .project-heading {
+        display: flex;
+        justify-content: space-between;
+        gap: 8px;
+        align-items: flex-start;
+      }
+      .project-heading h3 {
+        margin-bottom: 8px;
+        font-family: var(--display);
+        font-size: 19px;
+      }
+      .project-year {
+        flex: 0 0 auto;
+        color: var(--sky);
+        font-family: var(--mono);
+        font-size: 10px;
+      }
+      .project-body p {
+        min-height: 55px;
+        margin-bottom: 10px;
+        color: #526170;
+        font-size: 12px;
+        line-height: 1.45;
+      }
+      .project-tags {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 5px;
+      }
+      .project-tags span {
+        padding: 5px 7px;
+        color: #44606a;
+        background: #edf4f4;
+        font-family: var(--mono);
+        font-size: 9px;
+      }
+      .project-link {
+        display: inline-block;
+        margin-top: 11px;
+        color: var(--green);
+        font-size: 12px;
+        font-weight: 700;
+      }
+      .project-link::after {
+        padding-left: 5px;
+        content: "↗";
+      }
+
+      /* Skills */
+      .skill-board {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 15px;
+        margin-top: 24px;
+      }
+      .skill-panel {
+        min-height: 205px;
+        padding: 21px 23px;
+        border: 1px solid #dbe3e7;
+        background: white;
+      }
+      .skill-panel h3 {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        margin-bottom: 15px;
+        font-family: var(--display);
+        font-size: 22px;
+      }
+      .skill-panel h3::before {
+        width: 7px;
+        height: 22px;
+        background: var(--mint);
+        content: "";
+      }
+      .skill-chips {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 8px;
+      }
+      .skill-chips .chip {
+        font-size: 11px;
+      }
+      .skill-foot {
+        margin-top: 20px;
+        color: var(--muted);
+        font-size: 14px;
+      }
+
+      /* Publication */
+      .publication-layout {
+        display: grid;
+        grid-template-columns: 335px 1fr;
+        gap: 48px;
+        align-items: start;
+      }
+      .book-wrap {
+        position: relative;
+        width: 300px;
+        height: 390px;
+        padding: 9px;
+        background: white;
+        box-shadow: 0 15px 40px rgba(7, 19, 33, 0.16);
+        transform: rotate(-1.5deg);
+      }
+      .book-wrap img {
+        display: block;
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+      }
+      .book-label {
+        margin-top: 17px;
+        color: var(--muted);
+        font-family: var(--mono);
+        font-size: 11px;
+        text-align: center;
+      }
+      .publication-items {
+        display: grid;
+        gap: 13px;
+      }
+      .publication-item {
+        display: grid;
+        grid-template-columns: 56px 1fr;
+        gap: 14px;
+        padding: 15px 17px;
+        border-left: 3px solid var(--green);
+        background: white;
+      }
+      .publication-item .number {
+        color: var(--sky);
+        font-family: var(--display);
+        font-size: 28px;
+        font-weight: 600;
+      }
+      .publication-item h3 {
+        margin-bottom: 4px;
+        font-size: 15px;
+      }
+      .publication-item p {
+        margin-bottom: 0;
+        color: var(--muted);
+        font-size: 12px;
+        line-height: 1.42;
+      }
+      .publication-item a {
+        color: var(--green);
+        font-size: 11px;
+        font-weight: 700;
+      }
+      .service-photo {
+        width: 100%;
+        height: 105px;
+        margin-top: 7px;
+        border: 1px solid var(--line);
+        object-fit: cover;
+        object-position: center 40%;
+      }
+
+      /* Credentials */
+      .credential-layout {
+        display: grid;
+        grid-template-columns: 1.45fr 0.75fr;
+        gap: 31px;
+        margin-top: 17px;
+      }
+      .credential-grid {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 12px;
+      }
+      .credential-card {
+        overflow: hidden;
+        background: white;
+        border: 1px solid #d8e1e5;
+      }
+      .credential-card img {
+        display: block;
+        width: 100%;
+        height: 170px;
+        background: #e9eef0;
+        object-fit: cover;
+        object-position: center;
+      }
+      .credential-pages {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 4px;
+        padding: 5px;
+        background: #e9eef0;
+      }
+      .credential-card .credential-pages img {
+        height: 170px;
+        object-fit: contain;
+      }
+      .credential-card p {
+        min-height: 36px;
+        margin: 0;
+        padding: 10px 12px;
+        color: #344651;
+        font-size: 12px;
+        font-weight: 700;
+      }
+      .credential-card small {
+        display: block;
+        margin-top: 3px;
+        color: var(--muted);
+        font-size: 9px;
+        font-weight: 400;
+      }
+      .credential-list {
+        display: grid;
+        align-content: start;
+        gap: 10px;
+      }
+      .credential-list h3 {
+        margin: 3px 0 5px;
+        font-family: var(--display);
+        font-size: 23px;
+      }
+      .credential-list p {
+        margin: 0 0 6px;
+        color: var(--muted);
+        font-size: 12px;
+        line-height: 1.45;
+      }
+      .credential-row {
+        padding: 11px 13px;
+        border-left: 2px solid var(--mint);
+        background: white;
+      }
+      .credential-row strong {
+        display: block;
+        color: var(--navy);
+        font-size: 12px;
+      }
+      .credential-row span {
+        color: var(--muted);
+        font-size: 10px;
+      }
+      .doc-link {
+        display: inline-flex;
+        align-items: center;
+        gap: 7px;
+        color: var(--green);
+        font-size: 12px;
+        font-weight: 700;
+      }
+
+      /* Contact */
+      .contact-layout {
+        display: grid;
+        grid-template-columns: 1.1fr 0.9fr;
+        gap: 45px;
+        align-items: center;
+        height: 100%;
+      }
+      .contact-title {
+        max-width: 700px;
+        font-size: 70px;
+        line-height: 0.98;
+      }
+      .contact-title em {
+        color: var(--mint);
+        font-weight: 500;
+      }
+      .contact-copy {
+        max-width: 610px;
+        margin: 18px 0 0;
+        color: #bdcbd3;
+        font-size: 18px;
+        line-height: 1.55;
+      }
+      .contact-card {
+        padding: 30px;
+        border: 1px solid #314350;
+        background: #0d1d2b;
+      }
+      .contact-card p {
+        margin: 0 0 8px;
+        color: #8fa0ab;
+        font-family: var(--mono);
+        font-size: 11px;
+        letter-spacing: 0.1em;
+        text-transform: uppercase;
+      }
+      .contact-card a {
+        display: block;
+        width: fit-content;
+        margin: 0 0 20px;
+        color: #eff8f8;
+        font-size: 19px;
+        border-bottom: 1px solid #3c5965;
+        padding-bottom: 5px;
+      }
+      .contact-card a:last-child {
+        margin-bottom: 0;
+      }
+      .contact-card .email {
+        color: var(--mint);
+        font-size: 22px;
+      }
+      .contact-location {
+        margin-top: 21px;
+        color: #98aab5;
+        font-family: var(--mono);
+        font-size: 11px;
+      }
+
+      @page {
+        size: 13.333333in 7.5in;
+        margin: 0;
+      }
+      @media print {
+        html,
+        body {
+          width: 13.333333in;
+          height: auto;
+          background: white;
+        }
+        .slide {
+          width: 13.333333in;
+          height: 7.5in;
+          margin: 0;
+          padding: 0.604167in 0.791667in 0.5625in;
+        }
+        .cover {
+          padding: 0 0.791667in;
+        }
+        .cover-footer {
+          right: 0.791667in;
+          left: 0.791667in;
+        }
+        .slide-no {
+          right: 0.791667in;
+          bottom: 0.29in;
+        }
+        a {
+          -webkit-print-color-adjust: exact;
+          print-color-adjust: exact;
+        }
+      }
+      @media screen and (max-width: 900px) {
+        .slide {
+          width: 100%;
+          height: auto;
+          min-height: 100vh;
+          margin: 0 0 12px;
+          padding: 36px 26px 56px;
+        }
+        .cover {
+          padding: 0 26px 56px;
+        }
+        .cover .content,
+        .profile-layout,
+        .contact-layout,
+        .publication-layout,
+        .credential-layout {
+          grid-template-columns: 1fr;
+        }
+        .cover .content {
+          gap: 18px;
+        }
+        .cover-copy {
+          padding: 45px 0 0;
+        }
+        .cover h1 {
+          font-size: clamp(52px, 11vw, 76px);
+        }
+        .cover-photo-wrap {
+          width: min(100%, 360px);
+          height: 390px;
+          justify-self: center;
+        }
+        .experience-grid,
+        .project-grid {
+          grid-template-columns: 1fr;
+        }
+        .skill-board {
+          grid-template-columns: 1fr;
+        }
+        .project-image {
+          height: 250px;
+        }
+        .credential-grid {
+          grid-template-columns: 1fr 1fr;
+        }
+        .contact-title {
+          font-size: 54px;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <section class="slide dark grid-bg cover" aria-label="Cover">
+        <div class="content">
+          <div class="cover-copy">
+            <p class="eyebrow">Portfolio / 2026</p>
+            <h1><span>Risyad</span><span class="surname">Ridwansyah</span></h1>
+            <div class="rule"></div>
+            <p class="cover-role">
+              Fullstack Developer · Backend Engineer · Software QA
+            </p>
+            <p class="cover-caption">
+              I turn operational needs into stable, tested software — from
+              system design and API integration to quality assurance and
+              production handover.
+            </p>
+            <div class="cover-links">
+              <a href="mailto:risyadridwansyah@gmail.com">Email</a>
+              <a href="https://www.linkedin.com/in/risyad-ridwansyah/"
+                >LinkedIn</a
+              >
+              <a href="https://github.com/rdwnsyh">GitHub</a>
+              <a href="https://www.risyadridwansyah.my.id/">Website</a>
+            </div>
+          </div>
+          <div class="cover-photo-wrap">
+            <img
+              class="cover-photo"
+              src="./public/images/portrait-risyad-ridwansyah.jpg"
+              alt="Risyad Ridwansyah"
+            />
+            <span class="cover-stamp">Open to full-time</span>
+          </div>
+        </div>
+        <div class="cover-footer">
+          <span>Bandung, Indonesia</span><span>01 / 10</span>
+        </div>
+      </section>
+
+      <section class="slide dark" aria-label="About and core skills">
+        <div class="content">
+          <div class="topline">
+            <span>01 / Profile</span><span>About &amp; Core Strengths</span>
+          </div>
+          <div class="profile-layout">
+            <div>
+              <p class="eyebrow">About</p>
+              <h2>
+                Engineering for<br /><span class="accent"
+                  >real-world impact.</span
+                >
+              </h2>
+              <p class="profile-copy">
+                Informatics Engineering graduate (D3, GPA 3.79/4.00) with
+                hands-on experience across fullstack development, backend
+                systems, and software quality assurance. I build reliable
+                platforms, lead small teams, and keep delivery accountable from
+                requirements through handover.
+              </p>
+              <div class="stat-grid">
+                <div class="stat">
+                  <strong>43</strong><span>staff enabled by KaGeo</span>
+                </div>
+                <div class="stat">
+                  <strong>1,000+</strong
+                  ><span>collection records digitized</span>
+                </div>
+                <div class="stat">
+                  <strong>200+</strong><span>test cases completed</span>
+                </div>
+                <div class="stat">
+                  <strong>84%</strong><span>resolution across 102 bugs</span>
+                </div>
+              </div>
+            </div>
+            <div class="capability-list">
+              <article class="capability">
+                <h3>Fullstack product delivery</h3>
+                <p>
+                  Laravel, React.js, .NET, and responsive interfaces built
+                  around operational workflows.
+                </p>
+              </article>
+              <article class="capability">
+                <h3>Backend &amp; integrations</h3>
+                <p>
+                  REST APIs, PostgreSQL/MySQL, CAS Single Sign-On,
+                  authentication, and data synchronization.
+                </p>
+              </article>
+              <article class="capability">
+                <h3>Quality engineering</h3>
+                <p>
+                  Black-box, functional, and integration testing; issue
+                  prioritization, retesting, and release readiness.
+                </p>
+              </article>
+              <article class="capability">
+                <h3>Team leadership &amp; communication</h3>
+                <p>
+                  Led 3 developers and 4 QA interns; reported progress and
+                  translated findings into actionable work.
+                </p>
+              </article>
+            </div>
+          </div>
+        </div>
+        <span class="slide-no">02</span>
+      </section>
+
+      <section class="slide" aria-label="Professional experience">
+        <div class="content">
+          <div class="topline">
+            <span>02 / Experience</span
+            ><span>Three internships · measurable delivery</span>
+          </div>
+          <p class="eyebrow">Professional Experience</p>
+          <h2>
+            From test strategy to
+            <span class="accent">production systems.</span>
+          </h2>
+          <div class="experience-grid">
+            <article class="experience-card">
+              <span class="date">MAR 2026 — MAY 2026</span>
+              <h3>Software QA Intern<br />&amp; Team Lead</h3>
+              <p class="company">
+                PT Primalogic Global Teknologi<br />DP PKT Pension Fund System
+              </p>
+              <ul>
+                <li>Led 4 QA interns across 6 system modules.</li>
+                <li>
+                  Completed 200+ integration, black-box, and functional test
+                  cases.
+                </li>
+                <li>
+                  Tracked 102 bugs at an 84% resolution rate; verified fixes
+                  before handover.
+                </li>
+              </ul>
+              <div class="impact">
+                <span>4 interns</span><span>200+ tests</span
+                ><span>84% resolved</span>
+              </div>
+            </article>
+            <article class="experience-card">
+              <span class="date">JUN 2024 — DEC 2024</span>
+              <h3>Fullstack Developer<br />Intern</h3>
+              <p class="company">
+                Museum Geologi Bandung<br />KaGeo Collection System
+              </p>
+              <ul>
+                <li>
+                  Led 3 developers delivering a centralized collection platform.
+                </li>
+                <li>
+                  Digitized 1,000+ records for 43 staff and integrated ESDM
+                  APIs, CAS SSO, and SIPEG.
+                </li>
+                <li>
+                  Improved timeout fallback, deployed to production, and
+                  reported progress to stakeholders.
+                </li>
+              </ul>
+              <div class="impact">
+                <span>3 developers</span><span>43 users</span
+                ><span>1,000+ records</span>
+              </div>
+            </article>
+            <article class="experience-card">
+              <span class="date">JUN 2022 — SEP 2022</span>
+              <h3>Web Developer<br />Intern</h3>
+              <p class="company">
+                Marine Geological Survey &amp; Mapping Center (BBSPGL)
+              </p>
+              <ul>
+                <li>
+                  Built two responsive apps for meeting management and marine
+                  research-map access.
+                </li>
+                <li>
+                  Delivered CRUD, reporting, and Excel/PDF/CSV export workflows.
+                </li>
+                <li>
+                  Designed MySQL storage and supported secure data handling.
+                </li>
+              </ul>
+              <div class="impact">
+                <span>2 apps</span><span>Laravel</span><span>MySQL</span>
+              </div>
+            </article>
+          </div>
+        </div>
+        <span class="slide-no">03</span>
+      </section>
+
+      <section class="slide" aria-label="Software quality assurance internship evidence">
+        <div class="content">
+          <div class="topline">
+            <span>03 / QA Evidence</span><span>PT Primalogic Global Teknologi</span>
+          </div>
+          <p class="eyebrow">Software Quality Assurance Internship</p>
+          <h2>Evidence from the <span class="accent">testing lifecycle.</span></h2>
+          <div class="qa-evidence-grid">
+            <article class="qa-evidence-card">
+              <img src="./public/images/bukti software quality assurance/summary.png" alt="QA issue log summary showing bug totals and status" />
+              <div class="qa-evidence-caption"><strong>Issue summary</strong>102 defects logged · 86 closed · 14 pending PIC · 2 pending tester</div>
+            </article>
+            <article class="qa-evidence-card">
+              <img src="./public/images/bukti software quality assurance/gambar sistem yang dites.png" alt="Administration system under test during QA" />
+              <div class="qa-evidence-caption"><strong>System under test</strong>Administrator module and user-management workflow</div>
+            </article>
+            <article class="qa-evidence-card">
+              <img src="./public/images/bukti software quality assurance/lampiran screen bug dan error excel.png" alt="Issue log with bug descriptions and attached application screenshots" />
+              <div class="qa-evidence-caption"><strong>Bug evidence log</strong>Issue descriptions paired with application captures</div>
+            </article>
+            <article class="qa-evidence-card">
+              <img src="./public/images/bukti software quality assurance/log dan status perbaikan bug.png" alt="Bug status, ownership, and retest tracking spreadsheet" />
+              <div class="qa-evidence-caption"><strong>Fix &amp; retest tracking</strong>Owners, statuses, and retest outcomes recorded per issue</div>
+            </article>
+            <article class="qa-evidence-card">
+              <img src="./public/images/bukti software quality assurance/laporan hasil testing.png" alt="Formal test scenario and result report" />
+              <div class="qa-evidence-caption"><strong>Test result report</strong>Scenario-based test documentation and outcomes</div>
+            </article>
+          </div>
+          <p class="qa-evidence-note">Testing covered 6 modules using Vendor Integration, black-box, and functional testing; fixes were retested with the backend team before production handover.</p>
+        </div>
+        <span class="slide-no">04</span>
+      </section>
+
+      <section class="slide" aria-label="Featured projects one">
+        <div class="content">
+          <div class="topline">
+            <span>04 / Selected Work</span><span>Product systems</span>
+          </div>
+          <p class="eyebrow">Featured Projects</p>
+          <h2>
+            Systems designed to <span class="accent">make work visible.</span>
+          </h2>
+          <div class="project-grid">
+            <article class="project-card">
+              <img
+                class="project-image"
+                src="./public/images/halaman dashboard EVM 1.png"
+                alt="Client project progress tracker dashboard"
+              />
+              <div class="project-body">
+                <div class="project-heading">
+                  <h3>Client Project Progress Tracker</h3>
+                  <span class="project-year">2026</span>
+                </div>
+                <p>
+                  Clarifies client milestones with automatic progress
+                  calculations, work-item updates, and manager-ready reporting.
+                </p>
+                <div class="project-tags">
+                  <span>C#</span><span>.NET</span><span>JavaScript</span>
+                </div>
+                <a
+                  class="project-link"
+                  href="https://github.com/rdwnsyh/client-project-progress-tracker"
+                  >View repository</a
+                >
+              </div>
+            </article>
+            <article class="project-card">
+              <img
+                class="project-image"
+                src="./public/images/Kageo.PNG"
+                alt="KaGeo museum collection system interface"
+              />
+              <div class="project-body">
+                <div class="project-heading">
+                  <h3>KaGeo Collection System</h3>
+                  <span class="project-year">2024</span>
+                </div>
+                <p>
+                  Replaced fragmented manual records with a centralized platform
+                  integrated with ministry services and CAS SSO.
+                </p>
+                <div class="project-tags">
+                  <span>Laravel</span><span>React.js</span
+                  ><span>PostgreSQL</span>
+                </div>
+                <a
+                  class="project-link"
+                  href="https://github.com/rdwnsyh/app_museum_geologi"
+                  >View repository</a
+                >
+              </div>
+            </article>
+            <article class="project-card">
+              <img
+                class="project-image"
+                src="./public/images/focustalk.jpg"
+                alt="FocusTalk mobile learning support app"
+              />
+              <div class="project-body">
+                <div class="project-heading">
+                  <h3>FocusTalk</h3>
+                  <span class="project-year">2025</span>
+                </div>
+                <p>
+                  Mobile learning-support app detects distractions via system
+                  overlay and responds through heuristic rules.
+                </p>
+                <div class="project-tags">
+                  <span>Flutter</span><span>FastAPI</span><span>Python</span>
+                </div>
+                <a
+                  class="project-link"
+                  href="https://github.com/rdwnsyh/focustalk_app"
+                  >App repository</a
+                >
+                <a
+                  class="project-link"
+                  href="https://github.com/rdwnsyh/be_api_focustalk"
+                  >API repository</a
+                >
+              </div>
+            </article>
+          </div>
+        </div>
+        <span class="slide-no">05</span>
+      </section>
+
+      <section class="slide" aria-label="Featured projects two">
+        <div class="content">
+          <div class="topline">
+            <span>05 / Selected Work</span
+            ><span>Web experiences &amp; operations</span>
+          </div>
+          <p class="eyebrow">Featured Projects</p>
+          <h2>
+            Focused digital tools for
+            <span class="accent">people and teams.</span>
+          </h2>
+          <div class="project-grid">
+            <article class="project-card">
+              <img
+                class="project-image"
+                src="./public/images/cakrawala_muda_indonesia.png"
+                alt="Cakrawala Muda Indonesia student competition portal"
+              />
+              <div class="project-body">
+                <div class="project-heading">
+                  <h3>Cakrawala Muda Indonesia</h3>
+                  <span class="project-year">2025</span>
+                </div>
+                <p>
+                  Student competition portal pairing a public landing page with
+                  an organized event catalog.
+                </p>
+                <div class="project-tags">
+                  <span>Laravel</span><span>PHP</span><span>Blade</span>
+                </div>
+                <a
+                  class="project-link"
+                  href="https://github.com/rdwnsyh/cakrawala_muda_indonesia"
+                  >View repository</a
+                >
+              </div>
+            </article>
+            <article class="project-card">
+              <img
+                class="project-image"
+                src="./public/images/berkah_expedisi.png"
+                alt="Berkah Expedisi company profile and information system"
+              />
+              <div class="project-body">
+                <div class="project-heading">
+                  <h3>Berkah Expedisi</h3>
+                  <span class="project-year">2025</span>
+                </div>
+                <p>
+                  Company profile and information system presenting expedition
+                  services and operational details.
+                </p>
+                <div class="project-tags">
+                  <span>Laravel</span><span>PHP</span><span>CSS</span>
+                </div>
+                <a
+                  class="project-link"
+                  href="https://github.com/rdwnsyh/berkah-expedisi"
+                  >View repository</a
+                >
+              </div>
+            </article>
+            <article class="project-card">
+              <img
+                class="project-image"
+                src="./public/images/bbspgl.PNG"
+                alt="BBSPGL internal research mapping web application"
+              />
+              <div class="project-body">
+                <div class="project-heading">
+                  <h3>BBSPGL Operations &amp; Research Mapping</h3>
+                  <span class="project-year">2022</span>
+                </div>
+                <p>
+                  Two internal apps streamline meeting workflows and access to
+                  marine research maps.
+                </p>
+                <div class="project-tags">
+                  <span>Laravel</span><span>Bootstrap</span><span>MySQL</span>
+                </div>
+                <a class="project-link" href="https://github.com/rdwnsyh"
+                  >GitHub profile</a
+                >
+              </div>
+            </article>
+          </div>
+        </div>
+        <span class="slide-no">06</span>
+      </section>
+
+      <section class="slide" aria-label="Technical skills">
+        <div class="content">
+          <div class="topline">
+            <span>06 / Capabilities</span><span>Engineering toolkit</span>
+          </div>
+          <p class="eyebrow">Technical Skills</p>
+          <h2>Build. Integrate. <span class="accent">Validate.</span></h2>
+          <p class="intro">
+            A practical toolkit spanning product delivery, data, API
+            integration, and software quality.
+          </p>
+          <div class="skill-board">
+            <article class="skill-panel">
+              <h3>Languages</h3>
+              <div class="skill-chips">
+                <span class="chip">PHP</span><span class="chip">JavaScript</span
+                ><span class="chip">TypeScript</span
+                ><span class="chip">Python</span><span class="chip">Dart</span
+                ><span class="chip">C#</span><span class="chip">HTML</span
+                ><span class="chip">CSS</span>
+              </div>
+            </article>
+            <article class="skill-panel">
+              <h3>Frameworks &amp; Libraries</h3>
+              <div class="skill-chips">
+                <span class="chip">Laravel</span
+                ><span class="chip">React.js</span
+                ><span class="chip">Next.js</span
+                ><span class="chip">Flutter</span
+                ><span class="chip">FastAPI</span><span class="chip">.NET</span
+                ><span class="chip">Tailwind CSS</span
+                ><span class="chip">Bootstrap</span>
+              </div>
+            </article>
+            <article class="skill-panel">
+              <h3>Data &amp; Delivery</h3>
+              <div class="skill-chips">
+                <span class="chip">PostgreSQL</span
+                ><span class="chip">MySQL</span><span class="chip">MongoDB</span
+                ><span class="chip">REST APIs</span
+                ><span class="chip">CAS SSO</span><span class="chip">SIPEG</span
+                ><span class="chip">Git &amp; GitHub</span
+                ><span class="chip">Vercel</span
+                ><span class="chip">Postman</span>
+              </div>
+            </article>
+            <article class="skill-panel">
+              <h3>QA &amp; Methods</h3>
+              <div class="skill-chips">
+                <span class="chip">Black-box Testing</span
+                ><span class="chip">Functional Testing</span
+                ><span class="chip">Integration Testing</span
+                ><span class="chip">Vendor Integration Testing</span
+                ><span class="chip">Boundary Value Analysis</span
+                ><span class="chip">Defect Tracking</span
+                ><span class="chip">Bug Life Cycle</span
+                ><span class="chip">Retesting</span>
+              </div>
+            </article>
+          </div>
+          <p class="skill-foot">
+            Delivery strengths: requirements translation · API troubleshooting ·
+            data integrity · release readiness · clear stakeholder updates
+          </p>
+        </div>
+        <span class="slide-no">07</span>
+      </section>
+
+      <section class="slide" aria-label="Publications and community impact">
+        <div class="content">
+          <div class="topline">
+            <span>07 / Contributions</span
+            ><span>Publication · teaching · community</span>
+          </div>
+          <p class="eyebrow">Publications &amp; Impact</p>
+          <h2>
+            Share knowledge. <span class="accent">Measure outcomes.</span>
+          </h2>
+          <div class="publication-layout">
+            <div>
+              <div class="book-wrap">
+                <img
+                  src="./public/images/sertifikat/Buku Membangun Aplikasi To_Do List Dari Nol.jpg"
+                  alt="Cover of the published Laravel To-Do List book"
+                />
+              </div>
+              <p class="book-label">ISBN 9786340453935 · 154 PAGES</p>
+              <a
+                class="doc-link"
+                href="https://faaslibsmedia.com/Buku/Detail/Membangun-Aplikasi-To-Do-List-Dari-Nol"
+                >Explore the book ↗</a
+              >
+            </div>
+            <div class="publication-items">
+              <article class="publication-item">
+                <span class="number">01</span>
+                <div>
+                  <h3>Technical Book Author</h3>
+                  <p>
+                    Published a 154-page practical Laravel guide, taking a To-Do
+                    List application from initial setup to completion.
+                  </p>
+                </div>
+              </article>
+              <article class="publication-item">
+                <span class="number">02</span>
+                <div>
+                  <h3>MERPATI Journal Co-author</h3>
+                  <p>
+                    Evaluated a Laravel bootcamp for 40 students: average score
+                    rose from 46.25 to 72.80; 85% learned MVC, 90% implemented
+                    CRUD, and 80% mastered authentication.
+                  </p>
+                  <a
+                    href="https://ejurnal.ulbi.ac.id/index.php/merpati/article/view/4520"
+                    >Read article · DOI 10.36618/merpati.v7i1.4520 ↗</a
+                  >
+                </div>
+              </article>
+              <article class="publication-item">
+                <span class="number">03</span>
+                <div>
+                  <h3>Laravel Workshop Lead Instructor</h3>
+                  <p>
+                    Prepared and delivered hands-on training for 32 vocational
+                    Software Engineering students at SMKN 2 Cimahi.
+                  </p>
+                </div>
+              </article>
+              <article class="publication-item">
+                <span class="number">04</span>
+                <div>
+                  <h3>AI Literacy Trainer</h3>
+                  <p>
+                    Presented responsible AI use for school administration to 37
+                    teachers at SMKN 3 Bandung.
+                  </p>
+                  <a
+                    href="https://www.linkedin.com/feed/update/urn:li:activity:7388572919637057536/"
+                    >View LinkedIn post ↗</a
+                  >
+                </div>
+              </article>
+            </div>
+          </div>
+        </div>
+        <span class="slide-no">08</span>
+      </section>
+
+      <section class="slide" aria-label="Certificates and supporting documents">
+        <div class="content">
+          <div class="topline">
+            <span>08 / Credentials</span
+            ><span>Selected certificates &amp; documents</span>
+          </div>
+          <p class="eyebrow">Certificates &amp; Documents</p>
+          <h2>
+            Proof of learning,
+            <span class="accent">leadership &amp; delivery.</span>
+          </h2>
+          <div class="credential-layout">
+            <div class="credential-grid">
+              <article class="credential-card">
+                <img
+                  src="./public/images/sertifikat/sertifikat_internship_ulbi2026_risyad.jpg"
+                  alt="Software QA internship certificate"
+                />
+                <p>Software QA Internship · ULBI · 2026</p>
+              </article>
+              <article class="credential-card">
+                <img
+                  src="./public/images/sertifikat/kedaireka_Risyad Ridwansyah.png"
+                  alt="KaGeo Fullstack Developer internship certificate"
+                />
+                <p>KaGeo Fullstack Internship · 2024</p>
+              </article>
+              <article class="credential-card">
+                <img
+                  src="./public/images/sertifikat/Sertifikat PKM 2025 Risyad.jpg"
+                  alt="Laravel workshop instructor certificate"
+                />
+                <p>Laravel Workshop Instructor · 2025</p>
+              </article>
+              <article class="credential-card">
+                <div class="credential-pages">
+                  <img
+                    src="./public/images/sertifikat/sertifikat BNSP_Risyad Ridwansyah_page-0001.jpg"
+                    alt="Computer Networking Competency Test unit transcript"
+                  />
+                  <img
+                    src="./public/images/sertifikat/sertifikat BNSP_Risyad Ridwansyah_page-0002.jpg"
+                    alt="Computer Networking Competency Test certificate, Competent"
+                  />
+                </div>
+                <p>
+                  Computer Networking Competency Test – Competent
+                  <small>LSP P1 ULBI / BNSP · October 2026</small>
+                </p>
+              </article>
+            </div>
+            <aside class="credential-list">
+              <h3>Additional credentials</h3>
+              <p>Leadership, technical training, and competency records.</p>
+              <div class="credential-row">
+                <strong>BC400 · Introduction to the ABAP Workbench</strong
+                ><span>SAP foundational training</span>
+              </div>
+              <div class="credential-row">
+                <strong>Laravel Bootcamp Chairperson</strong
+                ><span>HIMATIF ULBI · 2025</span>
+              </div>
+              <div class="credential-row">
+                <strong>Laravel Bootcamp Lead Instructor</strong
+                ><span>19 participants · 2025</span>
+              </div>
+              <a
+                class="doc-link"
+                href="https://www.risyadridwansyah.my.id/#certificates"
+                >View certificate collection ↗</a
+              >
+            </aside>
+          </div>
+        </div>
+        <span class="slide-no">09</span>
+      </section>
+
+      <section class="slide dark grid-bg" aria-label="Contact">
+        <div class="content contact-layout">
+          <div>
+            <p class="eyebrow">Let’s connect</p>
+            <h2 class="contact-title">
+              Ready to build something <em>useful?</em>
+            </h2>
+            <div class="rule"></div>
+            <p class="contact-copy">
+              Open to full-time Software Engineer and Web Developer roles, as
+              well as thoughtful project collaborations. I usually respond
+              within 1–2 business days.
+            </p>
+            <p class="contact-location">
+              BANDUNG, INDONESIA · OPEN TO FULL-TIME
+            </p>
+          </div>
+          <div class="contact-card">
+            <p>Email</p>
+            <a class="email" href="mailto:risyadridwansyah@gmail.com"
+              >risyadridwansyah@gmail.com</a
+            >
+            <p>LinkedIn</p>
+            <a href="https://www.linkedin.com/in/risyad-ridwansyah/"
+              >linkedin.com/in/risyad-ridwansyah</a
+            >
+            <p>GitHub</p>
+            <a href="https://github.com/rdwnsyh">github.com/rdwnsyh</a>
+            <p>Portfolio</p>
+            <a href="https://www.risyadridwansyah.my.id/"
+              >risyadridwansyah.my.id</a
+            >
+          </div>
+        </div>
+        <div class="cover-footer">
+          <span>Risyad Ridwansyah · Portfolio Deck</span><span>10 / 10</span>
+        </div>
+      </section>
+    </main>
+  </body>
+</html>

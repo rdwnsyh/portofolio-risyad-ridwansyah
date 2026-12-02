@@ -1,7 +1,8 @@
 "use client";
 
-import { useEffect, useRef } from "react";
-import { FolderOpen, Mail } from "lucide-react";
+import { useEffect, useRef, useState } from "react";
+import Image from "next/image";
+import { FolderOpen, Mail, X } from "lucide-react";
 import { useContent } from "@/lib/i18n";
 import { ButtonLink } from "@/components/ui/button";
 import { Magnet } from "@/components/shared/Magnet";
@@ -11,6 +12,9 @@ import { SectionHeader } from "@/components/shared/SectionHeader";
 export function Experience() {
   const { experience, shared } = useContent();
   const railRef = useRef<HTMLDivElement>(null);
+  const [preview, setPreview] = useState<{ src: string; alt: string } | null>(
+    null,
+  );
 
   // Garis rel terisi mengikuti posisi scroll (seperti referensi)
   useEffect(() => {
@@ -117,6 +121,37 @@ export function Experience() {
                         </span>
                       ))}
                     </div>
+                    {("evidence" in item && item.evidence && item.evidence.length > 0) ? (
+                      <div className="mt-4 grid grid-cols-2 gap-2 sm:grid-cols-3 lg:grid-cols-4">
+                        {item.evidence.map((ev) => (
+                          <figure
+                            key={ev.src}
+                            className="max-w-[160px] overflow-hidden rounded-lg border border-slate-800 bg-slate-900/60"
+                          >
+                            <button
+                              type="button"
+                              onClick={() => setPreview(ev)}
+                              aria-label={`Perbesar: ${ev.alt}`}
+                              className="block w-full transition-transform duration-300 hover:scale-[1.02]"
+                            >
+                              <div className="relative aspect-square w-full">
+                                <Image
+                                  src={ev.src}
+                                  alt={ev.alt}
+                                  fill
+                                  sizes="(max-width: 640px) 50vw, 160px"
+                                  className="object-cover"
+                                  loading="lazy"
+                                />
+                              </div>
+                            </button>
+                            <figcaption className="px-2 py-1.5 text-[11px] leading-relaxed text-slate-400">
+                              {ev.alt}
+                            </figcaption>
+                          </figure>
+                        ))}
+                      </div>
+                    ) : null}
                   </div>
                 </Reveal>
               </li>
@@ -151,6 +186,42 @@ export function Experience() {
           </Magnet>
         </Reveal>
       </div>
+
+      {preview && (
+        <div
+          role="dialog"
+          aria-modal="true"
+          aria-label={preview.alt}
+          className="fixed inset-0 z-[60] flex items-center justify-center bg-slate-950/90 p-4 backdrop-blur"
+          onClick={() => setPreview(null)}
+        >
+          <div
+            className="relative max-h-[90vh] w-full max-w-5xl"
+            onClick={(e) => e.stopPropagation()}
+          >
+            <button
+              type="button"
+              onClick={() => setPreview(null)}
+              aria-label="Tutup"
+              className="absolute top-3 right-3 z-[2] flex h-9 w-9 items-center justify-center rounded-full border border-slate-700 bg-slate-950/90 text-slate-300 transition-colors hover:border-emerald-300/60 hover:text-emerald-300"
+            >
+              <X className="h-4 w-4" aria-hidden="true" />
+            </button>
+            <div className="relative h-[80vh] w-full">
+              <Image
+                src={preview.src}
+                alt={preview.alt}
+                fill
+                sizes="100vw"
+                className="object-contain"
+              />
+            </div>
+            <p className="mt-3 text-center text-sm text-slate-300">
+              {preview.alt}
+            </p>
+          </div>
+        </div>
+      )}
     </section>
   );
 }
