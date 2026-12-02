@@ -116,17 +116,19 @@ export const idContent = {
     pageContact: "Ajak Kerja Sama",
     items: [
       {
-        role: "Quality Assurance Intern & QA Intern Team Lead",
+        role: "Software Quality Assurance Intern & SQA Intern Team Lead",
         company:
           "PT Primalogic Global Teknologi - Dana Pensiun PT Pupuk Kalimantan Timur, Jakarta",
         initials: "PG",
         period: "Maret 2026 – Mei 2026",
         description:
-          "Magang Quality Assurance & QA Intern Team Lead pada sistem dana pensiun DP PKT — memimpin 4 QA intern, Vendor Integration Testing (VIT), black-box testing, dan manajemen defect di 6 modul.",
+          "Magang Software Quality Assurance & SQA Intern Team Lead pada sistem dana pensiun DP PKT — memimpin 4 QA intern, Vendor Integration Testing (integration testing), black-box testing, functional testing, dan manajemen defect di 6 modul.",
         highlights: [
           "Memimpin tim 4 QA intern selama pengujian sistem dana pensiun DP PKT, mendelegasikan tugas dari QA Lead dan melaporkan progres tim setiap hari.",
-          "Melakukan Vendor Integration Testing (VIT) dan black-box testing di 6 modul, menyelesaikan 200+ test case untuk memverifikasi fungsi dan alur data, dengan setiap temuan didokumentasikan dalam issue log.",
-          "Mengelola defect pada fase pengujian SDLC melalui issue log yang diklasifikasikan berdasarkan prioritas dan severity, serta memverifikasi perbaikan bersama tim backend sebelum production, menghasilkan 102 bug ditangani dengan tingkat penyelesaian 84% dan sistem lebih stabil untuk handover ke klien.",
+          "Melakukan Vendor Integration Testing (integration testing), black-box testing, dan functional testing di 6 modul, menyelesaikan 200+ test case untuk memverifikasi fungsi dan alur data antar modul, dengan setiap temuan didokumentasikan dalam issue log.",
+          "Menerapkan positive testing, negative testing, dan boundary value testing untuk memeriksa respons sistem terhadap input valid, input tidak valid, dan nilai batas.",
+          "Mencatat, menganalisis, dan melaporkan hasil pengujian melalui issue log yang diklasifikasikan berdasarkan prioritas dan severity, serta menyusun laporan hasil testing menggunakan Word dan Excel.",
+          "Mengelola 102 bug pada fase pengujian SDLC dengan tingkat penyelesaian 84%, dan memverifikasi perbaikan (retesting) bersama tim backend sebelum production, menghasilkan sistem lebih stabil untuk handover ke klien.",
         ],
         mainTech: [
           "Black-box Testing",
@@ -145,11 +147,11 @@ export const idContent = {
         description:
           "KaGeo Collection Storage Management System — menggantikan rekaman koleksi manual yang terfragmentasi dengan memimpin tim 3 developer, digunakan 43 staf untuk mendigitalkan 1.000+ rekaman koleksi geologi.",
         highlights: [
-          "Menggantikan rekaman koleksi manual yang terfragmentasi dengan memimpin tim 3 developer membangun sistem KaGeo (Laravel, React.js, Tailwind CSS, PostgreSQL), digunakan 43 staf untuk mendigitalkan 1.000+ rekaman koleksi geologi.",
-          "Menghubungkan sistem ke layanan kementerian dengan mengintegrasikan REST API Kementerian Energi dan Sumber Daya Mineral (ESDM), Single Sign-On (SSO) berbasis CAS, SIPEG, dan layanan data wilayah.",
-          "Menghilangkan data pegawai SIPEG yang hilang akibat API request timeout dengan men-debug log Laravel, memvalidasi endpoint di Postman, mengoptimalkan penanganan timeout API dan mekanisme fallback, serta memverifikasi sinkronisasi data akurat di 43 akun staf.",
-          "Mengamankan dan menstabilkan sistem dengan menerapkan alur autentikasi dan otorisasi, men-debug backend, mengoptimalkan kinerja, dan men-deploy ke lingkungan hosting production.",
-          "Menyelaraskan sistem dengan kebutuhan museum dengan mengarahkan developer menerapkan proses bisnis, merekomendasikan solusi proses bisnis, dan melaporkan progres ke stakeholder setiap tiga minggu.",
+          "Memimpin tim 3 developer dalam membangun sistem KaGeo dengan frontend React.js dan Tailwind CSS, backend Laravel, dan basis data PostgreSQL, digunakan 43 staf untuk mendigitalkan 1.000+ rekaman koleksi geologi.",
+          "Membangun integrasi sistem dengan layanan kementerian: REST API Kementerian Energi dan Sumber Daya Mineral (ESDM), Single Sign-On (SSO) berbasis CAS, SIPEG, dan layanan data wilayah.",
+          "Menghilangkan data pegawai SIPEG yang hilang akibat API timeout dengan men-debug log Laravel, memvalidasi endpoint di Postman, serta memperbaiki penanganan timeout dan mekanisme fallback, dengan sinkronisasi data diverifikasi di 43 akun staf.",
+          "Menerapkan alur autentikasi dan otorisasi, men-debug dan mengoptimalkan backend, serta men-deploy aplikasi ke lingkungan hosting production.",
+          "Mengarahkan developer dalam menerapkan proses bisnis museum serta melaporkan progres ke stakeholder setiap tiga minggu.",
         ],
         mainTech: [
           "Laravel",

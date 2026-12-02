@@ -112,17 +112,19 @@ export const enContent: SiteContent = {
     pageContact: "Work Together",
     items: [
       {
-        role: "Quality Assurance Intern & QA Intern Team Lead",
+        role: "Software Quality Assurance Intern & SQA Intern Team Lead",
         company:
           "PT Primalogic Global Teknologi - Dana Pensiun PT Pupuk Kalimantan Timur, Jakarta",
         initials: "PG",
         period: "March 2026 – May 2026",
         description:
-          "Quality Assurance internship & QA Intern Team Lead on the DP PKT pension fund system — leading 4 QA interns, Vendor Integration Testing (VIT), black-box testing, and defect management across 6 modules.",
+          "Software Quality Assurance internship & SQA Intern Team Lead on the DP PKT pension fund system — leading 4 QA interns, Vendor Integration Testing (integration testing), black-box testing, functional testing, and defect management across 6 modules.",
         highlights: [
           "Led a team of 4 QA interns during testing of the DP PKT pension fund system, delegating tasks from the QA Lead and reporting team progress daily.",
-          "Performed Vendor Integration Testing (VIT) and black-box testing across 6 modules, completing 200+ test cases to verify functions and data flow, with every finding documented in issue logs.",
-          "Managed defects in the testing phase of the SDLC through issue logs classified by priority and severity, and verified fixes with the backend team before production, resulting in 102 bugs managed at an 84% resolution rate and a more stable system for client handover.",
+          "Performed Vendor Integration Testing (integration testing), black-box testing, and functional testing across 6 modules, completing 200+ test cases to verify functions and data flow between modules, with every finding documented in issue logs.",
+          "Applied positive testing, negative testing, and boundary value testing to check system responses to valid input, invalid input, and boundary values.",
+          "Recorded, analyzed, and reported test results through issue logs classified by priority and severity, and prepared test result reports using Word and Excel.",
+          "Managed 102 bugs in the testing phase of the SDLC at an 84% resolution rate, and verified fixes (retesting) with the backend team before production, resulting in a more stable system for client handover.",
         ],
         mainTech: [
           "Black-box Testing",
@@ -141,11 +143,11 @@ export const enContent: SiteContent = {
         description:
           "KaGeo Collection Storage Management System — replaced manual, fragmented collection records by leading a team of 3 developers, used by 43 staff to digitize 1,000+ geological collection records.",
         highlights: [
-          "Replaced manual, fragmented collection records by leading a team of 3 developers in building the KaGeo management system (Laravel, React.js, Tailwind CSS, PostgreSQL), used by 43 staff to digitize 1,000+ geological collection records.",
-          "Connected the system to ministry services by integrating Ministry of Energy and Mineral Resources (ESDM) REST APIs, CAS-based Single Sign-On (SSO), SIPEG, and regional data services.",
-          "Eliminated missing SIPEG employee data caused by API request timeouts by debugging Laravel logs, validating endpoints in Postman, optimizing API timeout handling and fallback mechanisms, and verifying accurate data sync across 43 staff accounts.",
-          "Secured and stabilized the system by implementing authentication and authorization workflows, debugging the backend, optimizing performance, and deploying it to a production hosting environment.",
-          "Aligned the system with museum needs by directing developers on implementing business processes, recommending business process solutions, and reporting progress to stakeholders every three weeks.",
+          "Led a team of 3 developers in building the KaGeo management system with a React.js and Tailwind CSS frontend, Laravel backend, and PostgreSQL database, used by 43 staff to digitize 1,000+ geological collection records.",
+          "Built system integrations with ministry services: Ministry of Energy and Mineral Resources (ESDM) REST APIs, CAS-based Single Sign-On (SSO), SIPEG, and regional data services.",
+          "Eliminated missing SIPEG employee data caused by API timeouts by debugging Laravel logs, validating endpoints in Postman, and improving timeout handling and fallback mechanisms, with data sync verified across 43 staff accounts.",
+          "Implemented authentication and authorization workflows, debugged and optimized the backend, and deployed the application to a production hosting environment.",
+          "Directed developers in implementing the museum's business processes and reported progress to stakeholders every three weeks.",
         ],
         mainTech: [
           "Laravel",
